@@ -1,0 +1,29 @@
+name: zdbt_lakehouse_demo
+version: 1.0.0
+config-version: 2
+
+# profile: zdatabricks1
+profile: zbigquery1
+
+seeds:
+  zdbt_lakehouse_demo:
+    +schema: bronze
+    +quote_columns: false
+
+models:
+
+  zdbt_lakehouse_demo:
+    silver:
+      +schema: silver
+      +materialized: incremental
+    gold:
+      +schema: gold
+      +materialized: table
+    staging:
+      +schema: bronze
+      +materialized: view
+
+snapshots:
+
+  zdbt_lakehouse_demo:
+    +schema: gold_history

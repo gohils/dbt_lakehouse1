@@ -1,0 +1,111 @@
+# ==========================================
+# dbt Generated Artifacts
+# ==========================================
+
+# dbt compiled SQL output
+target/
+
+# dbt dependency packages
+dbt_packages/
+
+# dbt logs
+logs/
+
+# dbt partial parsing cache
+partial_parse.msgpack
+
+# dbt artifacts (if generated outside target)
+manifest.json
+run_results.json
+catalog.json
+semantic_manifest.json
+
+
+# ==========================================
+# dbt Profiles & Credentials
+# ==========================================
+
+# Local dbt profile (contains credentials)
+profiles.yml
+
+# Alternative profile locations
+.profile/
+.dbt/
+
+
+# ==========================================
+# Python Environment (dbt Core)
+# ==========================================
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python package builds
+build/
+dist/
+*.egg-info/
+
+
+# ==========================================
+# IDE / Editor Files
+# ==========================================
+
+# VS Code
+.vscode/
+
+# IntelliJ / PyCharm
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+
+# ==========================================
+# Operating System Files
+# ==========================================
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+
+# ==========================================
+# Environment Variables / Secrets
+# ==========================================
+
+.env
+.env.*
+*.pem
+*.key
+*.json
+
+# Service account credentials
+*-credentials.json
+*-key.json
+
+
+# ==========================================
+# Temporary Files
+# ==========================================
+
+*.tmp
+*.temp
+*.bak
+*.swp
+
+
+# ==========================================
+# dbt Cloud (if applicable)
+# ==========================================
+
+.dbt_cloud/
